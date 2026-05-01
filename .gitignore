@@ -1,0 +1,19 @@
+# Build outputs
+Debug/
+Release/
+*.elf
+*.bin
+*.map
+*.list
+
+# CubeIDE
+.metadata/
+.settings/
+*.launch
+
+# Drivers (vendor files - not yours)
+app/Drivers/
+bootloader/Drivers/
+
+# Mac
+.DS_Store
